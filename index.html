@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parita Weds Darshan | Royal Wedding Invitation</title>
+  <meta name="description" content="Together with their families, Parita & Darshan joyfully invite you to celebrate their Shubh Vivah." />
+  <meta property="og:title" content="Parita Weds Darshan — Wedding Invitation" />
+  <meta property="og:description" content="Join us in celebrating the union of Parita & Darshan. Tap to open your royal digital invitation." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Petals Layer -->
+  <div id="petalsContainer" class="petals-container" aria-hidden="true"></div>
+
+  <!-- Royal Entry Curtain Overlay -->
+  <div id="curtainOverlay" class="curtain-overlay" role="dialog" aria-modal="true" aria-label="Wedding Invitation Entrance">
+    <div class="curtain-panel curtain-left"></div>
+    <div class="curtain-panel curtain-right"></div>
+
+    <div class="curtain-content">
+      <div class="mandala-ring" aria-hidden="true">
+        <svg viewBox="0 0 220 220" class="mandala-svg">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fff0b8" />
+              <stop offset="50%" stop-color="#d4af37" />
+              <stop offset="100%" stop-color="#9e761e" />
+            </linearGradient>
+          </defs>
+          <circle cx="110" cy="110" r="102" fill="none" stroke="url(#goldGrad)" stroke-width="1.3" stroke-dasharray="4 4" />
+          <circle cx="110" cy="110" r="90" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.75" />
+          <g stroke="url(#goldGrad)" stroke-width="1.1" fill="none" opacity="0.85">
+            <path d="M110 8 L118 28 L110 36 L102 28 Z" />
+            <path d="M110 212 L118 192 L110 184 L102 192 Z" />
+            <path d="M8 110 L28 102 L36 110 L28 118 Z" />
+            <path d="M212 110 L192 102 L184 110 L192 118 Z" />
+            <path d="M38 38 L56 46 L58 58 L46 56 Z" />
+            <path d="M182 182 L164 174 L162 162 L174 164 Z" />
+            <path d="M182 38 L174 56 L162 58 L164 46 Z" />
+            <path d="M38 182 L46 164 L58 162 L56 174 Z" />
+          </g>
+        </svg>
+
+        <!-- Custom Royal P & D Crest Logo -->
+        <div class="pd-crest-logo">
+          <img src="assets/pd-logo.svg" alt="Parita and Darshan Monogram Logo" class="pd-logo-svg" />
+        </div>
+      </div>
+
+      <p class="curtain-invocation" id="curtainInvocation">॥ श्री गणेशाय नमः ॥</p>
+      <h1 class="curtain-names">
+        <span class="js-bride-first">Parita</span>
+        <span class="curtain-amp">&amp;</span>
+        <span class="js-groom-first">Darshan</span>
+      </h1>
+      <p class="curtain-sub">Cordially invite you to celebrate their Shubh Vivah</p>
+
+      <button id="openInviteBtn" class="btn-royal-seal" type="button">
+        <span class="seal-shimmer"></span>
+        <span class="seal-text">Tap to Open Invitation</span>
+      </button>
+      <p class="curtain-hint">Best experienced with sound on</p>
+    </div>
+  </div>
+
+  <!-- Floating Audio Toggle -->
+  <button id="musicToggle" class="music-fab" type="button" aria-label="Toggle wedding music" title="Toggle Music">
+    <span class="music-bars" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </span>
+    <span class="music-label">Music</span>
+  </button>
+
+  <!-- Sticky Pill Navigation -->
+  <nav class="bottom-nav" aria-label="Section Navigation">
+    <a href="#hero" class="nav-pill active">Home</a>
+    <a href="#couple" class="nav-pill">Couple</a>
+    <a href="#story" class="nav-pill">Story</a>
+    <a href="#events" class="nav-pill">Events</a>
+    <a href="#venue" class="nav-pill">Venue</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="mainContent">
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+
+      <!-- Ornate Jharokha Arch Card -->
+      <div class="container">
+        <div class="jharokha-frame reveal">
+          <!-- Corner Floral Ornaments -->
+          <svg class="corner-ornament top-left" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M6,94 C6,42 42,6 94,6" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M16,94 C16,48 48,16 94,16" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+            <circle cx="24" cy="24" r="6" fill="currentColor" opacity="0.7" />
+            <path d="M24,8 Q32,20 24,32 Q16,20 24,8 Z" fill="currentColor" opacity="0.5" />
+            <path d="M8,24 Q20,16 32,24 Q20,32 8,24 Z" fill="currentColor" opacity="0.5" />
+          </svg>
+          <svg class="corner-ornament top-right" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M6,94 C6,42 42,6 94,6" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M16,94 C16,48 48,16 94,16" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+            <circle cx="24" cy="24" r="6" fill="currentColor" opacity="0.7" />
+          </svg>
+
+          <!-- Auspicious Ganesh / Kalash Crest -->
+          <div class="auspicious-crest" aria-hidden="true">
+            <svg viewBox="0 0 80 80" class="kalash-svg">
+              <circle cx="40" cy="40" r="36" fill="none" stroke="#d4af37" stroke-width="1.2" opacity="0.6" />
+              <path d="M40 14 C34 22, 34 30, 40 34 C46 30, 46 22, 40 14 Z" fill="#d4af37" />
+              <path d="M26 24 C30 28, 35 30, 38 34 C32 33, 27 29, 26 24 Z" fill="#e6be53" />
+              <path d="M54 24 C50 28, 45 30, 42 34 C48 33, 53 29, 54 24 Z" fill="#e6be53" />
+              <path d="M29 36 L51 36 L47 41 C54 45, 56 56, 48 63 L32 63 C24 56, 26 45, 33 41 Z" fill="none" stroke="#d4af37" stroke-width="2" />
+              <path d="M35 48 L45 48 M40 43 L40 53" stroke="#d4af37" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <p class="invocation-text" id="heroInvocation">॥ श्री गणेशाय नमः ॥</p>
+          <p class="hero-kicker" id="heroSubtitle">Together with their families</p>
+
+          <div class="couple-hero-names">
+            <span class="hero-name js-bride-first">Parita</span>
+            <span class="hero-weds">weds</span>
+            <span class="hero-name js-groom-first">Darshan</span>
+          </div>
+
+          <div class="hero-divider" aria-hidden="true">
+            <span></span>
+            <i class="diamond"></i>
+            <span></span>
+          </div>
+
+          <p class="hero-quote" id="heroQuote"></p>
+
+          <div class="hero-meta-pills">
+            <span class="meta-pill">
+              <span class="pill-icon">📅</span>
+              <span id="heroDisplayDate">14th February 2027</span>
+            </span>
+            <span class="meta-pill">
+              <span class="pill-icon">📍</span>
+              <span id="heroDisplayCity">Udaipur, Rajasthan</span>
+            </span>
+          </div>
+
+          <!-- Countdown Timer -->
+          <div class="countdown-wrapper" aria-label="Countdown to the Wedding">
+            <p class="countdown-label">Counting down to Shubh Vivah</p>
+            <div class="countdown-grid" id="countdownGrid">
+              <div class="count-box">
+                <span class="count-num" id="cdDays">00</span>
+                <span class="count-unit">Days</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cdHours">00</span>
+                <span class="count-unit">Hours</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cdMinutes">00</span>
+                <span class="count-unit">Mins</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cdSeconds">00</span>
+                <span class="count-unit">Secs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#events" class="btn-primary">View Celebrations</a>
+            <button id="saveDateBtn" type="button" class="btn-outline">Save the Date (.ics)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUPLE & FAMILIES SECTION -->
+    <section id="couple" class="section section-ivory">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Shubh Vivah</span>
+          <h2 class="section-title">The Happy Couple</h2>
+          <p class="section-subtitle" id="familyInviteNote"></p>
+        </div>
+
+        <div class="couple-grid">
+          <!-- Bride Card -->
+          <article class="couple-card reveal">
+            <div class="portrait-frame" id="bridePortrait"></div>
+            <span class="role-tag">The Bride</span>
+            <h3 class="person-name" id="brideFullName">Parita Sharma</h3>
+            <p class="person-parents" id="brideParents"></p>
+            <p class="person-bio" id="brideBio"></p>
+          </article>
+
+          <!-- Center Heart Connector -->
+          <div class="couple-connector reveal" aria-hidden="true">
+            <div class="connector-medallion">
+              <span>&amp;</span>
+            </div>
+          </div>
+
+          <!-- Groom Card -->
+          <article class="couple-card reveal">
+            <div class="portrait-frame" id="groomPortrait"></div>
+            <span class="role-tag">The Groom</span>
+            <h3 class="person-name" id="groomFullName">Darshan Patel</h3>
+            <p class="person-parents" id="groomParents"></p>
+            <p class="person-bio" id="groomBio"></p>
+          </article>
+        </div>
+
+        <!-- Families Banner -->
+        <div class="families-banner reveal">
+          <div class="family-side">
+            <span class="family-label">Bride's Family</span>
+            <strong id="brideFamilyName">Sharma Family</strong>
+          </div>
+          <div class="family-emblem" aria-hidden="true">✦</div>
+          <div class="family-side">
+            <span class="family-label">Groom's Family</span>
+            <strong id="groomFamilyName">Patel Family</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR STORY TIMELINE -->
+    <section id="story" class="section section-maroon">
+      <div class="container">
+        <div class="section-header light reveal">
+          <span class="section-eyebrow">Humari Kahani</span>
+          <h2 class="section-title">Our Journey Together</h2>
+          <p class="section-subtitle">Every chapter brought us closer to our forever</p>
+        </div>
+
+        <div class="timeline" id="storyTimeline"></div>
+      </div>
+    </section>
+
+    <!-- WEDDING EVENTS ITINERARY -->
+    <section id="events" class="section section-ivory">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Shubh Karyakram</span>
+          <h2 class="section-title">Wedding Celebrations</h2>
+          <p class="section-subtitle">Mark your calendar for two days of joy, music, and sacred rituals</p>
+        </div>
+
+        <div class="events-grid" id="eventsGrid"></div>
+      </div>
+    </section>
+
+    <!-- VENUE & DIRECTIONS -->
+    <section id="venue" class="section section-blush">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Utsav Sthan</span>
+          <h2 class="section-title">Venue &amp; Directions</h2>
+          <p class="section-subtitle">All wedding ceremonies will be hosted at one grand heritage destination</p>
+        </div>
+
+        <div class="venue-layout reveal">
+          <div class="venue-info-card">
+            <div class="venue-badge">Royal Destination</div>
+            <h3 id="venueName">Royal Heritage Palace &amp; Resort</h3>
+            <p class="venue-address" id="venueAddress"></p>
+            <p class="venue-note" id="venueNote"></p>
+
+            <div class="venue-actions">
+              <a id="venueMapLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                Open in Google Maps ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="venue-map-frame">
+            <iframe
+              id="venueIframe"
+              title="Wedding Venue Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-monogram">
+        <img src="assets/pd-logo.svg" alt="Parita and Darshan Monogram Logo" width="68" height="68" />
+      </div>
+      <h2 class="footer-names">
+        <span class="js-bride-first">Parita</span> &amp; <span class="js-groom-first">Darshan</span>
+      </h2>
+      <p class="footer-hashtag" id="footerHashtag">#ParitaWedsDarshan</p>
+      <p class="footer-note">With lots of love &amp; gratitude from our families.</p>
+
+      <button id="shareInviteBtn" type="button" class="btn-whatsapp-outline">
+        Share Invitation on WhatsApp
+      </button>
+
+      <p class="footer-credit">Crafted with love for Parita &amp; Darshan</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

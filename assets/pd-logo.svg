@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Parita and Darshan Royal Monogram Logo">
+  <defs>
+    <radialGradient id="crestBg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#781026" />
+      <stop offset="68%" stop-color="#460714" />
+      <stop offset="100%" stop-color="#28030a" />
+    </radialGradient>
+    <linearGradient id="crestGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4c4" />
+      <stop offset="45%" stop-color="#e5be58" />
+      <stop offset="100%" stop-color="#9b6e15" />
+    </linearGradient>
+  </defs>
+
+  <!-- Solid Velvet Medallion Backing -->
+  <circle cx="110" cy="110" r="100" fill="url(#crestBg)" stroke="url(#crestGold)" stroke-width="3.2" />
+  <circle cx="110" cy="110" r="91" fill="none" stroke="url(#crestGold)" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.8" />
+  <circle cx="110" cy="110" r="84" fill="none" stroke="url(#crestGold)" stroke-width="0.9" opacity="0.55" />
+
+  <!-- Top Royal Lotus Crown -->
+  <path d="M110 26 C104 37, 105 46, 110 50 C115 46, 116 37, 110 26 Z" fill="url(#crestGold)" />
+  <path d="M93 34 C98 39, 103 43, 106 48 C99 48, 94 43, 93 34 Z" fill="url(#crestGold)" opacity="0.92" />
+  <path d="M127 34 C122 39, 117 43, 114 48 C121 48, 126 43, 127 34 Z" fill="url(#crestGold)" opacity="0.92" />
+  <circle cx="110" cy="21" r="2.6" fill="url(#crestGold)" />
+
+  <!-- Side Floral Wreath Flourishes -->
+  <path d="M40 134 C30 112, 33 84, 50 64 C43 86, 43 112, 50 132 Z" fill="url(#crestGold)" opacity="0.78" />
+  <path d="M180 134 C190 112, 187 84, 170 64 C177 86, 177 112, 170 132 Z" fill="url(#crestGold)" opacity="0.78" />
+  <circle cx="43" cy="144" r="2.4" fill="url(#crestGold)" opacity="0.85" />
+  <circle cx="177" cy="144" r="2.4" fill="url(#crestGold)" opacity="0.85" />
+
+  <!-- Ornate Intertwined Style P & D Initials -->
+  <text x="68" y="132" text-anchor="middle" fill="url(#crestGold)" font-family="'Playfair Display', Georgia, serif" font-size="64" font-weight="700">P</text>
+  <text x="152" y="132" text-anchor="middle" fill="url(#crestGold)" font-family="'Playfair Display', Georgia, serif" font-size="64" font-weight="700">D</text>
+
+  <!-- Center Connecting Line & Heart Motif -->
+  <line x1="110" y1="74" x2="110" y2="91" stroke="url(#crestGold)" stroke-width="1.4" opacity="0.8" />
+  <path d="M110 120 C110 120, 97 111, 97 103 C97 98.5, 100.8 95.5, 104.8 95.5 C107.4 95.5, 109.2 97, 110 98.8 C110.8 97, 112.6 95.5, 115.2 95.5 C119.2 95.5, 123 98.5, 123 103 C123 111, 110 120, 110 120 Z" fill="url(#crestGold)" />
+  <line x1="110" y1="127" x2="110" y2="144" stroke="url(#crestGold)" stroke-width="1.4" opacity="0.8" />
+
+  <!-- Bottom Ornamental Arc -->
+  <path d="M68 156 Q110 174 152 156" fill="none" stroke="url(#crestGold)" stroke-width="1.6" opacity="0.9" />
+  <polygon points="110,162 114,167 110,172 106,167" fill="url(#crestGold)" />
+</svg>
